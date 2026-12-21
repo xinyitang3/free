@@ -26,6 +26,6 @@ jobs:
           git add README.md
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update README timestamp"
+            git commit -m "Update README.md"
             git push
           fi
