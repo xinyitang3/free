@@ -2,7 +2,7 @@
 
 > 防失联频道：[@MiaChatChannel](https://t.me/MiaChatChannel)
 
-> 代理更新时间：<!-- AUTO_UPDATE_TIME -->UTC+08:00 2026-12-21 11:35:27
+> 代理更新时间：<!-- AUTO_UPDATE_TIME -->UTC+08:00 2026-12-22 13:03:54
 
 ## 公益免费代理节点订阅
 
